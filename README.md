@@ -1,8 +1,21 @@
 # LateFrame
 
-Current version: `0.4.0`
+Current version: `0.4.1`
 
-LateFrame is a Linux UDP traffic generator for experiments where packet inter-arrival time matters.
+LateFrame is a Linux UDP traffic generator for experiments where packet inter-arrival time matters. 
+
+It was developed as the traffic-generation and replay framework used in the evaluation of LatencyScope. If you use LateFrame in academic work, please cite:
+```bibtex
+@misc{maghsoudnia2026latencyscopesystemlevelmathematicalframework,
+      title={LatencyScope: A System-Level Mathematical Framework for 5G RAN Latency}, 
+      author={Arman Maghsoudnia and Aoyu Gong and Raphael Cannatà and Dan Mihai Dumitriu and Haitham Hassanieh},
+      year={2026},
+      eprint={2511.21277},
+      archivePrefix={arXiv},
+      primaryClass={cs.NI},
+      url={https://arxiv.org/abs/2511.21277}, 
+}
+```
 
 The motivation is simple: `ping` and `fping` are useful network tools, but they are not precise packet schedulers. If you need to generate traffic at a target interval with low jitter, they are the wrong baseline.
 
