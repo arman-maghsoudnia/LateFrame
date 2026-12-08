@@ -4,16 +4,18 @@ Current version: `0.4.1`
 
 LateFrame is a Linux UDP traffic generator for experiments where packet inter-arrival time matters. 
 
-It was developed as the traffic-generation and replay framework used in the evaluation of LatencyScope. If you use LateFrame in academic work, please cite:
+It was developed as the traffic-generation and replay framework used in the evaluation of [LatencyScope](https://github.com/arman-maghsoudnia/LatencyScope). If you use LateFrame in academic work, please cite:
 ```bibtex
-@misc{maghsoudnia2026latencyscopesystemlevelmathematicalframework,
-      title={LatencyScope: A System-Level Mathematical Framework for 5G RAN Latency}, 
-      author={Arman Maghsoudnia and Aoyu Gong and Raphael Cannatà and Dan Mihai Dumitriu and Haitham Hassanieh},
-      year={2026},
-      eprint={2511.21277},
-      archivePrefix={arXiv},
-      primaryClass={cs.NI},
-      url={https://arxiv.org/abs/2511.21277}, 
+@InProceedings{maghsoudnia_et_al:OASIcs.NINeS.2027,
+  author    = {Maghsoudnia, Arman and Gong, Aoyu and Cannat{\`a}, Raphael and Dumitriu, Dan Mihai and Hassanieh, Haitham},
+  title     = {{LatencyScope: A System-Level Mathematical Framework for 5G RAN Latency}},
+  booktitle = {2nd New Ideas in Networked Systems (NINeS 2027)},
+  series    = {Open Access Series in Informatics (OASIcs)},
+  ISSN      = {2190-6807},
+  year      = {2027},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  address   = {Dagstuhl, Germany},
+  note      = {To appear}
 }
 ```
 
@@ -403,3 +405,9 @@ For generated traffic modes, LateFrame writes a sequence ID at the beginning of 
 
 - `/tmp/lateframe.log`
 - `/tmp/lateframe-capture.pcap`
+
+## License
+
+Copyright (c) 2026 ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE, Switzerland,
+Laboratory of Sensing and Networking Systems (SENS). Licensed under the
+[Apache License, Version 2.0](LICENSE).

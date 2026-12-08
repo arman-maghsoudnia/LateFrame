@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE, Switzerland,
+# Laboratory of Sensing and Networking Systems (SENS).
+# SPDX-License-Identifier: Apache-2.0
 
 from __future__ import annotations
 
